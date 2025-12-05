@@ -1,0 +1,2 @@
+# Emotion-Detection-from-EEG-Signals-using-advance-deep-learning-techniques
+A complete end to end EEG emotion recognition system built using Python and TensorFlow. This project includes DNN, LSTM, GRU, BiLSTM, Hybrid DNN LSTM, Hybrid DNN GRU, and a Transformer model for classifying emotions from EEG FFT features. The code covers preprocessing, model training, evaluation, confusion matrix visualization, and prediction.
